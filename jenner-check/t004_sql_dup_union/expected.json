@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T08:40:29Z",
+  "_captured_run_id": "r_29863955ddb74f929ce1a1438afb04a5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table users created with 3 columns.",
+    "NOTE: Table guests created with 1 columns.",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

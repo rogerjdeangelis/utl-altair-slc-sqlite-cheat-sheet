@@ -1,0 +1,6 @@
+ name  age  row_num  prev_name  next_name
+-----  ---  -------  ---------  ---------
+Carol   17        1                 Alice
+Alice   25        2      Carol        Bob
+  Bob   30        3      Alice       Dave
+ Dave   52        4        Bob           

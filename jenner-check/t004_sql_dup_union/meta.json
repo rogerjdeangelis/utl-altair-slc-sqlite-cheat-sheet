@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sql_dup_union",
+  "source_file": "utl-altair-slc-sqlite-cheat-sheet.sas",
+  "source_blob_sha": "03294adc6ba212d2c76099791a6d3ab3e5eb4666",
+  "source_commit": "719a1a9fc3a5d1d07e951393e4a2e0606af8caa2",
+  "notes": "Derived from the cheat sheet's Find-duplicates (GROUP BY/HAVING) and UNION patterns; an ORDER BY was added to the UNION for a stable listing. Run via PROC SQL."
+}
