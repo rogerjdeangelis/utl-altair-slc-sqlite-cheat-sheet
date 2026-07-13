@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_subquery",
+  "source_file": "utl-altair-slc-sqlite-cheat-sheet.sas",
+  "source_blob_sha": "03294adc6ba212d2c76099791a6d3ab3e5eb4666",
+  "source_commit": "719a1a9fc3a5d1d07e951393e4a2e0606af8caa2",
+  "notes": "Derived from the cheat sheet's Subqueries section: rows above the average age via a scalar subquery in WHERE, run via PROC SQL."
+}

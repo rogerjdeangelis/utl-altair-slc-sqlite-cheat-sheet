@@ -1,0 +1,11 @@
+ name  age
+-----  ---
+  Bob   30
+Alice   25
+total  avg_age  sum_age  min_age  max_age
+-----  -------  -------  -------  -------
+    2     27.5       55       25       30
+ name  age_group
+-----  ---------
+Alice      Adult
+  Bob      Adult
